@@ -130,5 +130,5 @@ App runs at: http://localhost:5173
 
 ## Author
 
-Name: <!-- your name -->  
-GitHub: <!-- your GitHub -->
+Name: Mohd Anas  
+GitHub: https://github.com/mohdanas690
